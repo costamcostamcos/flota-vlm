@@ -3,3 +3,4 @@ pandas
 requests
 folium>=0.17
 streamlit-folium>=0.22
+openpyxl

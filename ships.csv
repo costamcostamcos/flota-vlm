@@ -1,33 +1,33 @@
-nazwa,typ,imo,mmsi,znak
-Emanuel,Guard,7902439,,T7BT6
-Maria,Guard,7301051,,T7AO9
-Mary Ann,Guard,7211842,,T7BP7
-Faxaborg,Guard,6810471,,T7AQ8
-Inge,Guard,9866433,,T7AM8
-Dolfijn,Guard,5004570,,MSKQ9
-Amber 1,Guard,8709470,232059393,MRPI7
-Kaylee,Guard,9182382,,MSIT9
-Eversand,Guard,8136087,,T7BP5
-Tonijn,Guard,7505358,,T7AL5
-Walvis,Guard,7208649,,MSKR2
-Jason II,Guard,8827404,,MJFY4
-Linda C,Guard,7367689,,T7AR7
-Seagull,Guard,7936765,,T7BT8
-Osprey,Guard,8402694,,C6CH5
-Theo,Guard,9065455,,T7BC6
-Flamingo,Guard,6911861,,T7CN8
-St. John,Seismic support,8521713,,T7BT7
-Shannon,Seismic support,8871754,,T7AD7
-Andrea,Seismic support,8008187,,T7AK4
-Ary,Seismic support,8928480,,T7AY4
-Sursum Corda,Seismic support,8119508,,T7CW5
-Fungy,Seismic support,8003450,,T7CU2
-Jan van Gent,Seismic support,8410093,,T7BP6
-Aquarius 1,Seismic support,8862636,,T7AE8
-Tess,MPSV,9736559,,T7AH7
-Emswind,MPSV,9824540,,C6DX8
-Jacobus,MPSV,9910284,,MIVU7
-Miranda,MPSV,9738258,,T7AD2
-Mimer,Survey,8661812,,T7AK9
-Eagle 1,ERRV,8325171,,MNJR6
-Adrianus,Harbour tug,,244710479,
+nazwa,typ,imo,mmsi,znak,bandera,dl_m,gt,rok,karta_pdf
+Emanuel,Guard,7902439,,T7BT6,San Marino,28.02,182,1979,https://vanlaarmaritime.com/wp-content/uploads/2025/07/EMANUEL-CV.pdf
+Maria,Guard,7301051,,T7AO9,San Marino,32.9,255,1973,https://vanlaarmaritime.com/wp-content/uploads/2024/10/MARIA-CV-1.pdf
+Mary Ann,Guard,7211842,,T7BP7,San Marino,32.70,177,1972,https://vanlaarmaritime.com/wp-content/uploads/2025/10/MARY-ANN-CV.pdf
+Faxaborg,Guard,6810471,,T7AQ8,San Marino,32.35,335,1967,https://vanlaarmaritime.com/wp-content/uploads/2024/10/FAXABORG-CV.pdf
+Inge,Guard,9866433,,T7AM8,San Marino,29.71,192,2018,https://vanlaarmaritime.com/wp-content/uploads/2025/07/INGE-CV.pdf
+Dolfijn,Guard,5004570,,MSKQ9,Wielka Brytania,27.00,99,1960,https://vanlaarmaritime.com/wp-content/uploads/2025/08/Dolfijn-CV.pdf
+Amber 1,Guard,8709470,232059393,MRPI7,Wielka Brytania,42.8,399,1981,https://vanlaarmaritime.com/wp-content/uploads/2025/01/AMBER-1-CV.pdf
+Kaylee,Guard,9182382,,MSIT9,Wielka Brytania,24.95,105,1997,https://vanlaarmaritime.com/wp-content/uploads/2025/10/KAYLEE-CV.pdf
+Eversand,Guard,8136087,,T7BP5,San Marino,29.20,125,1973,https://vanlaarmaritime.com/wp-content/uploads/2025/07/EVERSAND-CV.pdf
+Tonijn,Guard,7505358,,T7AL5,San Marino,34.24,196,1975,https://vanlaarmaritime.com/wp-content/uploads/2024/10/TONIJN-CV.pdf
+Walvis,Guard,7208649,,MSKR2,Wielka Brytania,27.00,108,1972,https://vanlaarmaritime.com/wp-content/uploads/2025/08/WALVIS-CV.pdf
+Jason II,Guard,8827404,,MJFY4,Wielka Brytania,26.02,127,1963,https://vanlaarmaritime.com/wp-content/uploads/2025/07/JASON-II-CV.pdf
+Linda C,Guard,7367689,,T7AR7,San Marino,32.10,269,1974,https://vanlaarmaritime.com/wp-content/uploads/2025/07/LINDA-C-CV.pdf
+Seagull,Guard,7936765,,T7BT8,San Marino,29.00,199,1973,https://vanlaarmaritime.com/wp-content/uploads/2025/10/SEAGULL-CV.pdf
+Osprey,Guard,8402694,,C6CH5,Bahamy,36.15,390,1984,https://vanlaarmaritime.com/wp-content/uploads/2024/10/OSPREY-CV.pdf
+Theo,Guard,9065455,,T7BC6,San Marino,41,393,1993,https://vanlaarmaritime.com/wp-content/uploads/2024/10/THEO-CV.pdf
+Flamingo,Guard,6911861,,T7CN8,San Marino,26.76,159,1968,https://vanlaarmaritime.com/wp-content/uploads/2025/10/FLAMINGO-CV.pdf
+St. John,Seismic support,8521713,,T7BT7,San Marino,36.50,298,1987,https://vanlaarmaritime.com/wp-content/uploads/2025/10/ST-JOHN-CV.pdf
+Shannon,Seismic support,8871754,,T7AD7,San Marino,37.50,333,1991,https://vanlaarmaritime.com/wp-content/uploads/2024/10/SHANNON-CV.pdf
+Andrea,Seismic support,8008187,,T7AK4,San Marino,39.94,399,1981,https://vanlaarmaritime.com/wp-content/uploads/2024/10/ANDREA-CV.pdf
+Ary,Seismic support,8928480,,T7AY4,San Marino,36.80,284,1980,https://vanlaarmaritime.com/wp-content/uploads/2024/10/ARY-CV.pdf
+Sursum Corda,Seismic support,8119508,,T7CW5,San Marino,38.25,347,1981,https://vanlaarmaritime.com/wp-content/uploads/2024/10/SURSUM-CORDA-CV-2.pdf
+Fungy,Seismic support,8003450,,T7CU2,San Marino,36.57,302,1980/2010,https://vanlaarmaritime.com/wp-content/uploads/2024/10/FUNGY-CV.pdf
+Jan van Gent,Seismic support,8410093,,T7BP6,San Marino,37.15,366,1986,https://vanlaarmaritime.com/wp-content/uploads/2024/10/JAN-VAN-GENT-CV-1.pdf
+Aquarius 1,Seismic support,8862636,,T7AE8,San Marino,39.80,331,1970,https://vanlaarmaritime.com/wp-content/uploads/2024/10/AQUARIUS-1-CV.pdf
+Tess,MPSV,9736559,,T7AH7,San Marino,37.50,387,2015,https://vanlaarmaritime.com/wp-content/uploads/2025/07/TESS-CV.pdf
+Emswind,MPSV,9824540,,C6DX8,Bahamy,33.59,394,2018,https://vanlaarmaritime.com/wp-content/uploads/2025/07/EMSWIND-CV.pdf
+Jacobus,MPSV,9910284,,MIVU7,Wielka Brytania,37.50,399,2022,https://vanlaarmaritime.com/wp-content/uploads/2024/10/JACOBUS-CV.pdf
+Miranda,MPSV,9738258,,T7AD2,San Marino,37.50,397,2016,https://vanlaarmaritime.com/wp-content/uploads/2024/10/MIRANDA-CV.pdf
+Mimer,Survey,8661812,,T7AK9,San Marino,24.46,220,1997,https://vanlaarmaritime.com/wp-content/uploads/2024/10/MIMER-CV.pdf
+Eagle 1,ERRV,8325171,,MNJR6,Wielka Brytania,33.24,306,1984,https://vanlaarmaritime.com/wp-content/uploads/2024/10/EAGLE-1-CV-1.pdf
+Adrianus,Harbour tug,,244710479,,Holandia,14.05,38,1970,https://vanlaarmaritime.com/wp-content/uploads/2024/10/Adrianus-Van-Laar-Maritime-_-Van-Laar-Maritime.pdf

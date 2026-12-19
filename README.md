@@ -31,6 +31,14 @@ Dane pochodzą z Wingo Marine API. Bez klucza API aplikacja działa w trybie DEM
   Od tej chwili odświeżenie całej floty kosztuje **2 kredyty**. Nawet przy odświeżaniu co 10 minut przez całą dobę daje to ok. 8 640 kredytów miesięcznie.
 - Dane pobierają się tylko wtedy, gdy ktoś otworzy aplikację, i nie częściej niż co `REFRESH_MINUTES`. Wielokrotne otwieranie nie zużywa dodatkowych kredytów.
 
+## Funkcje
+
+- **Mapa**: statki, znaki nawigacyjne (OpenSeaMap), farmy wiatrowe (EMODnet) i Twoje pliki GPX z folderu `mapy/`. Warstwy włącza się ikoną w rogu mapy.
+- **Tabela**: sortowanie po kolumnach, ⚠ przy statkach bez sygnału, przycisk *Pobierz tabelę (Excel)*.
+- **Statek**: karta statku (bandera, znak, IMO, rok, długość, GT, link do karty PDF armatora) oraz pogoda na pozycji: wiatr w kn i °B, porywy, fala i prognoza na 48 h (Open-Meteo).
+- **Odległości**: dystans, kurs i czas dojścia każdego statku do wybranego statku, portu albo wpisanej pozycji (np. `54 36.2N 018 48.0E`).
+- **Bez sygnału**: ostrzeżenie u góry, gdy statek nie nadaje dłużej niż `SILENT_HOURS` (domyślnie 6 h, można zmienić w sekretach).
+
 ## Jak działa podział
 
 1. Pozycja w strefie z `ports.csv` → **W porcie** (z nazwą portu).
