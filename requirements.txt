@@ -1,0 +1,5 @@
+streamlit>=1.45
+pandas
+requests
+folium>=0.17
+streamlit-folium>=0.22
